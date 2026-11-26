@@ -11,7 +11,7 @@ Every change to the parameters grows a new garden.
 
 | | |
 |---|---|
-| 🌐 **Live demo** | https://YOUR-APP.onrender.com  ← replace after deploying |
+| 🌐 **Live demo** |  https://recursive-garden.onrender.com |
 | 🎬 **Demo video** | https://youtu.be/YOUR-VIDEO  ← replace after uploading |
 | 🤖 **AI prompt log** | [PROMPTS.md](PROMPTS.md) |
 
