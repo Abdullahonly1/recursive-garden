@@ -1,0 +1,14 @@
+{
+  "name": "recursive-garden",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn a recursive fractal tree into a relaxing, interactive musical experience.",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

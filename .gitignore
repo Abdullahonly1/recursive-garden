@@ -1,0 +1,5 @@
+node_modules/
+backend/data/compositions.json
+backend/data/*.tmp
+.DS_Store
+*.log

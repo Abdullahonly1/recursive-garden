@@ -1,0 +1,107 @@
+[
+  {
+    "id": "morning-willow",
+    "name": "Morning Willow",
+    "description": "Bright pentatonic kalimba under soft rain",
+    "params": {
+      "depth": 8,
+      "branches": 2,
+      "spread": 22,
+      "decay": 0.74,
+      "chaos": 0.3,
+      "seed": 108,
+      "scale": "pentatonicMajor",
+      "key": "D",
+      "tempo": 54,
+      "timbre": "kalimba",
+      "ambient": "rain",
+      "ambientLevel": 0.5,
+      "reverb": 0.6,
+      "season": "spring"
+    }
+  },
+  {
+    "id": "bamboo-wind",
+    "name": "Bamboo Wind",
+    "description": "Hirajōshi glass bells and mountain air",
+    "params": {
+      "depth": 6,
+      "branches": 3,
+      "spread": 30,
+      "decay": 0.68,
+      "chaos": 0.2,
+      "seed": 2024,
+      "scale": "hirajoshi",
+      "key": "E",
+      "tempo": 48,
+      "timbre": "glass",
+      "ambient": "wind",
+      "ambientLevel": 0.45,
+      "reverb": 0.75,
+      "season": "spring"
+    }
+  },
+  {
+    "id": "ocean-fern",
+    "name": "Ocean Fern",
+    "description": "Slow dorian harp beside the waves",
+    "params": {
+      "depth": 9,
+      "branches": 2,
+      "spread": 16,
+      "decay": 0.78,
+      "chaos": 0.15,
+      "seed": 77,
+      "scale": "dorian",
+      "key": "A",
+      "tempo": 44,
+      "timbre": "harp",
+      "ambient": "ocean",
+      "ambientLevel": 0.6,
+      "reverb": 0.7,
+      "season": "summer"
+    }
+  },
+  {
+    "id": "midnight-sakura",
+    "name": "Midnight Sakura",
+    "description": "Dreamy lydian blossoms on a summer night",
+    "params": {
+      "depth": 7,
+      "branches": 2,
+      "spread": 38,
+      "decay": 0.7,
+      "chaos": 0.45,
+      "seed": 3301,
+      "scale": "lydian",
+      "key": "F",
+      "tempo": 52,
+      "timbre": "glass",
+      "ambient": "night",
+      "ambientLevel": 0.55,
+      "reverb": 0.8,
+      "season": "autumn"
+    }
+  },
+  {
+    "id": "quiet-cedar",
+    "name": "Quiet Cedar",
+    "description": "Minor pentatonic, almost still",
+    "params": {
+      "depth": 10,
+      "branches": 2,
+      "spread": 12,
+      "decay": 0.8,
+      "chaos": 0.1,
+      "seed": 9,
+      "scale": "pentatonicMinor",
+      "key": "C",
+      "tempo": 42,
+      "timbre": "kalimba",
+      "ambient": "none",
+      "ambientLevel": 0,
+      "reverb": 0.85,
+      "season": "winter"
+    }
+  }
+]
